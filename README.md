@@ -27,7 +27,7 @@ Then visit `http://localhost:8000`.
 
 ## Before publishing
 
-1. Verify `rrishabh465@gmail.com` is the correct public contact address before publishing.
+1. Confirm `rrishabh465@gmail.com` remains the correct public contact address.
 2. Update event dates and details when they are confirmed.
 3. Add real student projects and get permission before publishing names, photos, or project links.
 4. Confirm the contact/location information and club details with the team.
@@ -42,4 +42,4 @@ To collect membership entries, connect a form provider or backend and update the
 4. Select the `main` branch and `/ (root)`, then save.
 5. Wait for the Pages deployment to finish. GitHub will show the public website URL in the Pages settings.
 
-The site uses relative asset and page links, so it works from a GitHub Pages project URL as well as a custom domain. For a repository named `niet-coding-club-website` under the GitHub account `rishabh465-web`, the expected Pages address is `https://rishabh465-web.github.io/niet-coding-club-website/` after the repository is created and deployment succeeds. This address is not live until those steps have been completed.
+The site uses relative asset and page links, so it works from a GitHub Pages project URL as well as a custom domain. This project is published from `rrishabh465-web/niet-coding-club-website` at https://rrishabh465-web.github.io/niet-coding-club-website/.
