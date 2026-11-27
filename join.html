@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Interested in coding? Contact the NIET Coding Club and tell us what you would like to learn."><meta name="theme-color" content="#142d72">
+  <title>Join Us | Coding Club</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"><script src="js/script.js" defer></script>
+</head>
+<body><a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><a class="brand" href="index.html" aria-label="Coding Club home"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span><span>Coding<span class="brand-light">Club</span></span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="menu-icon" aria-hidden="true"></span><span class="sr-only">Open navigation</span></button><nav class="site-nav" id="primary-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="events.html">Events</a><a href="projects.html">Projects</a><a href="resources.html">Resources</a><a class="nav-join" href="join.html" aria-current="page">Join Us <span aria-hidden="true">↗</span></a></nav></header>
+  <main id="main">
+    <section class="page-hero"><div><p class="eyebrow"><span class="eyebrow-dot"></span> You belong here</p><h1>Start where<br><span class="text-accent">you are.</span></h1><p class="hero-copy">New to coding? Already building? Tell us what you are curious about and we will help you find a starting point.</p></div><div class="page-hero-stamp stamp-join" aria-hidden="true"><span>✦</span><small>YOUR<br>IDEA<br>MATTERS</small></div></section>
+    <section class="section section-padded join-layout">
+      <div class="join-aside"><p class="eyebrow">A quick hello</p><h2>Let's find your <span class="text-accent">next step.</span></h2><p>Fill in the form to check your details. This static demo does not send or save submissions.</p><div class="join-aside-detail"><span aria-hidden="true">✳</span><span>Beginner-friendly<br>All interests welcome</span></div><div class="join-aside-detail"><span aria-hidden="true">⌁</span><span>Meet people who<br>like to make things</span></div></div>
+      <div class="form-card"><form id="join-form" novalidate>
+        <div class="form-heading"><span>01 — JOIN THE CLUB</span><h3>Tell us about you.</h3></div>
+        <label for="name">Your name <span aria-hidden="true">*</span></label><input id="name" name="name" type="text" autocomplete="name" placeholder="e.g. Alex Kumar" aria-describedby="name-error" required><small class="field-error" id="name-error"></small>
+        <label for="email">Email address <span aria-hidden="true">*</span></label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" aria-describedby="email-error" required><small class="field-error" id="email-error"></small>
+        <label for="phone">Mobile number <span aria-hidden="true">*</span></label><input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10-digit number" aria-describedby="phone-error" required><small class="field-error" id="phone-error"></small>
+        <label for="interest">What would you like to learn?</label><select id="interest" name="interest"><option value="">Choose an area (optional)</option><option>Web development</option><option>Python and data</option><option>App development</option><option>Project building</option><option>Not sure yet</option></select>
+        <label for="message">Why would you like to join? <span aria-hidden="true">*</span></label><textarea id="message" name="message" rows="4" maxlength="500" placeholder="Tell us what you are curious about..." aria-describedby="message-error message-count" required></textarea><small class="field-error" id="message-error"></small><p class="character-count" id="message-count" aria-live="polite">0 / 500 characters</p>
+        <button class="button button-accent form-submit" type="submit">Check my details <span aria-hidden="true">→</span></button>
+        <p class="form-note">Demo only: your details are validated in your browser and are not sent or stored.</p>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      </form></div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="footer-top"><a class="brand brand-footer" href="index.html"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span><span>Coding<span class="brand-light">Club</span></span></a><p>Building access to technology.<br>Supporting SDG 9 through student-led innovation.</p><a class="footer-email" href="mailto:rrishabh465@gmail.com">rrishabh465@gmail.com <span aria-hidden="true">↗</span></a></div><div class="footer-bottom"><span>© <span data-current-year>2026</span> NIET Coding Club · Group E-1</span><span>Made to learn. Built to share.</span><a href="contact.html">Contact</a></div></footer>
+</body></html>
